@@ -5,7 +5,7 @@
 #include <GLES2/gl2.h>
 #include <pthread.h>
 #include <unistd.h>
-#include <dobby.h>
+#include "dobby.h"
 
 #define LOG(...) __android_log_print(ANDROID_LOG_INFO, "cdwire", __VA_ARGS__)
 
