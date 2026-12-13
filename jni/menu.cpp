@@ -8,7 +8,7 @@ extern bool g_aimbot, g_espBox, g_espLine, g_espHealth, g_espName;
 extern bool g_speed, g_noRecoil, g_instantReload, g_radar, g_resetQuest;
 extern float g_speedMult, g_aimFov, g_aimSmooth;
 extern int g_aimBone;
-extern ImU32 g_espColor;
+extern unsigned int g_espColor;
 
 static char g_keyInput[64] = "";
 static bool g_authenticated = false;
@@ -110,5 +110,5 @@ void RenderMenu(bool* open) {
         ImGui::End();
     }
     ImGui::Render();
-    ImGui_ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
+    ImGui::ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
 }
